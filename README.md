@@ -28,10 +28,3 @@ This is the implementation of TimeBelief for long-term time series forecasting.
 
    Results are saved to `results/<run>/metrics.json`. You can set `DATA_ROOT` and `HORIZONS` to change the dataset directory and forecast horizons. Use `--use_gpu false` to run on CPU.
 
-### FLOPs
-
-Estimate FLOPs for one FP32 forecast window with all input variables, counting two operations per multiply–accumulate. Use the same model options as in training.
-
-```bash
-python -m utils.flops --enc_in 7 --pred_len 96 --use_gpu false
-```
